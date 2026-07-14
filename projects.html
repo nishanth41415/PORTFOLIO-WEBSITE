@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Selected projects by Nishanth V including CivicChain, Smart Classroom and RugShield.">
+  <meta name="theme-color" content="#1f5eff">
+  <title>Projects | Nishanth V</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Nishanth V home">
+      <span class="brand-mark">NV</span>
+      <span class="brand-text">Nishanth V</span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a aria-current="page" href="projects.html">Projects</a>
+      <a href="experience.html">Journey</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle color theme" title="Toggle theme"><i data-lucide="sun"></i></button>
+      <button class="icon-button nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" title="Menu"><i data-lucide="menu"></i></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Projects</p>
+        <h1>Selected builds across AI verification, classroom systems and blockchain data pipelines.</h1>
+        <p>
+          These projects are written from the resume you provided, so every claim here stays grounded in what you have actually worked on.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" aria-label="Project filters">
+          <button class="filter is-active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="ai">AI</button>
+          <button class="filter" type="button" data-filter="backend">Backend</button>
+          <button class="filter" type="button" data-filter="hackathon">Hackathon</button>
+        </div>
+
+        <div class="project-stack">
+          <article class="project-detail" data-project data-tags="ai backend hackathon">
+            <div class="project-detail-head">
+              <div>
+                <p class="project-meta">AI Lead - 4-person team</p>
+                <h2>CivicChain AI Infrastructure Verification</h2>
+              </div>
+              <div class="tag-row">
+                <span>Python</span>
+                <span>Groq SDK</span>
+                <span>Multimodal Llama</span>
+              </div>
+            </div>
+            <p>
+              CivicChain is a Python prototype that compares citizen complaint images with contractor completion images. The goal is to support payment workflows with a structured approve-or-reject verification output.
+            </p>
+            <ul class="evidence-list">
+              <li>Compared multi-image inputs using a multimodal Llama model through Groq.</li>
+              <li>Encoded local images as base64 data URLs and validated multi-image requests.</li>
+              <li>Returned structured JSON with issue type, resolution status, confidence and reasoning.</li>
+              <li>Created reusable image-encoding and verification functions while debugging API and media errors.</li>
+            </ul>
+          </article>
+
+          <article class="project-detail" data-project data-tags="ai backend hackathon">
+            <div class="project-detail-head">
+              <div>
+                <p class="project-meta">Flask - Firebase - OpenCV</p>
+                <h2>Smart Classroom</h2>
+              </div>
+              <div class="tag-row">
+                <span>Flask</span>
+                <span>Firebase</span>
+                <span>OpenCV</span>
+              </div>
+            </div>
+            <p>
+              Smart Classroom is a role-based classroom management prototype for registration, attendance, assignments, notes, notices and analytics.
+            </p>
+            <ul class="evidence-list">
+              <li>Integrated facial recognition using OpenCV and face_recognition.</li>
+              <li>Handled base64 capture, single-face validation and Firestore-backed student and teacher records.</li>
+              <li>Resolved Python package compatibility and Firebase API issues.</li>
+              <li>Qualified the internal Smart India Hackathon round.</li>
+            </ul>
+          </article>
+
+          <article class="project-detail" data-project data-tags="backend hackathon">
+            <div class="project-detail-head">
+              <div>
+                <p class="project-meta">Solana ecosystem risk pipeline</p>
+                <h2>RugShield</h2>
+              </div>
+              <div class="tag-row">
+                <span>Solana</span>
+                <span>Redis</span>
+                <span>PostgreSQL</span>
+                <span>Docker</span>
+              </div>
+            </div>
+            <p>
+              RugShield is a blockchain hackathon project focused on a Solana mint-event pipeline, with Dockerized infrastructure for stream and database work.
+            </p>
+            <ul class="evidence-list">
+              <li>Set up Dockerized Redis and PostgreSQL services.</li>
+              <li>Defined database tables for mint address, timestamp and program ID data.</li>
+              <li>Tested Redis stream ingestion for Solana mint-event data.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="section-note">
+          <p>Specific project repository links are not listed in the resume yet. Until you share them, this page keeps the project claims descriptive and links only to your GitHub profile.</p>
+          <a class="button secondary" href="https://github.com/nishanth41415" target="_blank" rel="noopener"><i data-lucide="github"></i> GitHub Profile</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year></span> Nishanth V.</p>
+      <div class="footer-links">
+        <a href="mailto:nishanth41415@gmail.com">Email</a>
+        <a href="https://github.com/nishanth41415" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/Nishanth-V-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Nishanth V for hackathon teams, backend prototypes and AI project collaboration.">
+  <meta name="theme-color" content="#1f5eff">
+  <title>Contact | Nishanth V</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Nishanth V home">
+      <span class="brand-mark">NV</span>
+      <span class="brand-text">Nishanth V</span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Journey</a>
+      <a aria-current="page" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle color theme" title="Toggle theme"><i data-lucide="sun"></i></button>
+      <button class="icon-button nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" title="Menu"><i data-lucide="menu"></i></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero contact-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Contact</p>
+        <h1>Reach out for hackathon teams, backend prototypes and AI project experiments.</h1>
+        <p>
+          I am based in Chennai, Tamil Nadu and currently studying Computer Science and Engineering at SRM IST Ramapuram.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-list">
+          <a class="contact-item" href="mailto:nishanth41415@gmail.com">
+            <i data-lucide="mail"></i>
+            <span>
+              <strong>Email</strong>
+              nishanth41415@gmail.com
+            </span>
+          </a>
+          <a class="contact-item" href="https://github.com/nishanth41415" target="_blank" rel="noopener">
+            <i data-lucide="github"></i>
+            <span>
+              <strong>GitHub</strong>
+              github.com/nishanth41415
+            </span>
+          </a>
+          <div class="contact-item">
+            <i data-lucide="map-pin"></i>
+            <span>
+              <strong>Location</strong>
+              Chennai, Tamil Nadu
+            </span>
+          </div>
+        </div>
+
+        <form class="contact-form" data-contact-form>
+          <label>
+            Your name
+            <input name="name" type="text" autocomplete="name" required>
+          </label>
+          <label>
+            Your email
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="6" required></textarea>
+          </label>
+          <button class="button primary" type="submit">
+            <i data-lucide="send"></i>
+            Send Email
+          </button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year></span> Nishanth V.</p>
+      <div class="footer-links">
+        <a href="mailto:nishanth41415@gmail.com">Email</a>
+        <a href="https://github.com/nishanth41415" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/Nishanth-V-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>

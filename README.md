@@ -1,2 +1,18 @@
-This portfolio presents a curated selection of my projects, demonstrating a commitment to quality, precision, and results. Each case study outlines the objective, process, and solution delivered.
-It serves as a testament to my professional capabilities and a foundation for potential collaboration.
+# Nishanth V Portfolio
+
+Multi-page personal portfolio for Nishanth V, built as a static website for GitHub Pages.
+
+## Pages
+
+- `index.html` - home
+- `about.html` - background, education, skills and resume
+- `projects.html` - selected projects
+- `experience.html` - learning journey, training and activities
+- `contact.html` - contact and collaboration prompts
+
+## Content source
+
+The website content is based on the resume file provided locally at:
+
+`C:\Users\User\Downloads\Nishanth V (1).pdf`
+
