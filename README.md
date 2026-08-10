@@ -2,6 +2,18 @@
 
 Multi-page personal portfolio for Nishanth V, built as a static website for GitHub Pages.
 
+## Highlights
+
+- Responsive multi-page layout without a frontend framework
+- Accessible navigation and semantic page structure
+- Dedicated project, experience, about, and contact pages
+- Downloadable resume and optimized local assets
+- Compatible with GitHub Pages and other static hosts
+
+## Technology
+
+HTML5, CSS3, and vanilla JavaScript. No runtime dependencies are required.
+
 ## Pages
 
 - `index.html` - home
