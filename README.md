@@ -35,7 +35,7 @@ Open `index.html` directly, or serve the folder with:
 python -m http.server 8000
 ```
 
-Then visit `http://127.0.0.1:8000`.
+Then visit (https://nishanth-portfolio-opal.vercel.app/).
 
 ## Deployment
 
